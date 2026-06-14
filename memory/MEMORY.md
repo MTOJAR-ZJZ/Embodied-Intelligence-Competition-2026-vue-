@@ -1,0 +1,9 @@
+- [Overview](project/overview.md) — 项目介绍、赛事信息、来源
+- [Tech Stack](project/tech-stack.md) — Vue 3 + Vite 技术栈及选型理由
+- [Architecture](project/architecture.md) — 组件树、composables、数据流
+- [Conventions](development/conventions.md) — 命名规范、组件设计、CSS 约定
+- [Decisions](development/decisions.md) — 关键决策记录（含被否方案）
+- [User Profile](user/profile.md) — 用户画像、偏好、沟通习惯
+- [Lessons Learned](lessons-learned.md) — 重构过程中走的弯路和复盘教训
+- [Troubleshooting](experience/troubleshooting.md) — 常见问题排障手册
+- [Memory SOP](project-memory-sop.md) — 项目记忆系统标准操作流程说明
